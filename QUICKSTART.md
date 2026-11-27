@@ -10,7 +10,7 @@ python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
 pip install -r requirements.txt -c constraints.txt
 ```
-pyzbar also needs the zbar library: on Ubuntu 24.04 and later `sudo apt install libzbar0t64`, on older Debian and Ubuntu `sudo apt install libzbar0`; the Windows pyzbar wheel includes it. constraints.txt pins the versions the tests last passed with.
+pyzbar also needs the zbar library: on Ubuntu 24.04 `sudo apt install libzbar0t64` (tested). On older Debian and Ubuntu the package is `libzbar0` (not tested); the Windows pyzbar wheel includes it (not tested). constraints.txt pins the versions the tests last passed with.
 
 **Termux (Android):** see the setup notes at the top of `requirements-termux.txt`, then:
 ```bash
@@ -94,6 +94,8 @@ DATA_DIR=./data          # Database folder (relative to the project folder)
 ## License
 
 GNU General Public License, version 3 only (SPDX: `GPL-3.0-only`). Later versions of the GPL do not apply. See the LICENSE file.
+
+Documentation: Creative Commons Attribution 4.0 International (SPDX: `CC-BY-4.0`), https://creativecommons.org/licenses/by/4.0/
 
 ## Author
 

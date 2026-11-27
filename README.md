@@ -27,7 +27,7 @@ This project is a free, open-source Python codebase. It is not a standalone APK.
 ## Quick Start
 
 ### Prerequisites
-- Python 3.8+
+- Python 3 (tested with 3.13; older versions not checked)
 - pip (package manager)
 - Camera access (for scanning)
 
@@ -48,10 +48,13 @@ pip install -r requirements.txt -c constraints.txt
 
 pyzbar needs the zbar system library. Without it the tests stop with "Unable to find zbar shared library".
 
-- Ubuntu 24.04 and later: `sudo apt install libzbar0t64`
-- Older Debian and Ubuntu: `sudo apt install libzbar0`
-- Windows: the pyzbar wheel includes zbar, so nothing extra is needed
-- Termux: see the notes at the top of [requirements-termux.txt](requirements-termux.txt)
+| System | Command | Tested |
+|--------|---------|--------|
+| Ubuntu 24.04 | `sudo apt install libzbar0t64` | Yes (fresh clone, 122 of 122 tests, Nov 27, 2026; also on GitHub Actions) |
+| Older Debian and Ubuntu | `sudo apt install libzbar0` | No |
+| Other Linux | your distribution's zbar library package | No |
+| Windows | nothing extra: the pyzbar wheel includes zbar | No |
+| Termux | see the notes at the top of [requirements-termux.txt](requirements-termux.txt) | No |
 
 Dropping `-c constraints.txt` installs the newest versions that requirements.txt allows, which may differ from the tested set.
 

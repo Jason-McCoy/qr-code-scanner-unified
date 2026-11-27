@@ -37,7 +37,7 @@ source venv/bin/activate
 pip install -r requirements.txt -c constraints.txt
 ```
 
-pyzbar needs the zbar system library: on Ubuntu 24.04 and later `sudo apt install libzbar0t64`, on older Debian and Ubuntu `sudo apt install libzbar0`. The Windows pyzbar wheel includes it.
+pyzbar needs the zbar system library: on Ubuntu 24.04 `sudo apt install libzbar0t64` (tested). On older Debian and Ubuntu the package is `libzbar0` (not tested). The Windows pyzbar wheel includes it (not tested). The full table is in the README.
 
 ### 4. Verify Installation
 

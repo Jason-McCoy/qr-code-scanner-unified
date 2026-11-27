@@ -14,6 +14,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - README, QUICKSTART and docs/SETUP.md: the zbar system library step, including
   the Ubuntu 24.04 package name libzbar0t64 (libzbar0 no longer exists there)
 - SECURITY.md: a real policy in place of GitHub's template
+- README, QUICKSTART, docs/SETUP.md: each zbar install line marked tested or
+  not tested; README states Python 3.13 as the tested version; QUICKSTART
+  gains the CC BY 4.0 documentation line
 
 Review and fixes, November 5, 2026. Full details, test output and open items:
 docs/REVIEW-RECORD-2026-11-05.md
