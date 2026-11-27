@@ -34,8 +34,10 @@ source venv/bin/activate
 ### 3. Install Dependencies
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirements.txt -c constraints.txt
 ```
+
+pyzbar needs the zbar system library: on Ubuntu 24.04 and later `sudo apt install libzbar0t64`, on older Debian and Ubuntu `sudo apt install libzbar0`. The Windows pyzbar wheel includes it.
 
 ### 4. Verify Installation
 

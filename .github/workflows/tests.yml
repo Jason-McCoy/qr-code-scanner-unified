@@ -1,0 +1,27 @@
+# Runs the test suite on every push and pull request.
+# SPDX-License-Identifier: GPL-3.0-only
+name: tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install the zbar system library
+        run: sudo apt-get update && sudo apt-get install -y libzbar0t64
+      - name: Install Python packages (pinned)
+        run: pip install -r requirements.txt -c constraints.txt
+      - name: Run tests
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: pytest tests/ -v --cov=shared

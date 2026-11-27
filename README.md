@@ -42,9 +42,18 @@ cd qr-code-scanner-unified
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
-# Install dependencies
-pip install -r requirements.txt
+# Install dependencies (constraints.txt pins the versions the tests last passed with)
+pip install -r requirements.txt -c constraints.txt
 ```
+
+pyzbar needs the zbar system library. Without it the tests stop with "Unable to find zbar shared library".
+
+- Ubuntu 24.04 and later: `sudo apt install libzbar0t64`
+- Older Debian and Ubuntu: `sudo apt install libzbar0`
+- Windows: the pyzbar wheel includes zbar, so nothing extra is needed
+- Termux: see the notes at the top of [requirements-termux.txt](requirements-termux.txt)
+
+Dropping `-c constraints.txt` installs the newest versions that requirements.txt allows, which may differ from the tested set.
 
 ### Running the Application
 
@@ -97,6 +106,8 @@ qr-code-scanner-unified/
 ```bash
 pytest tests/ -v --cov=shared
 ```
+
+The tests also run automatically on GitHub for every push and pull request (Ubuntu 24.04, Python 3.13, the pinned versions in constraints.txt). See the Actions tab for results.
 
 The desktop tests need PyQt5 and are skipped without it (for example on Termux). Without a screen, set `QT_QPA_PLATFORM=offscreen`.
 

@@ -1,21 +1,24 @@
 # Security Policy
 
-## Supported Versions
+## Supported versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+This project has no numbered releases yet. Security fixes go to the `main` branch only. Use the latest `main`.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Reporting a vulnerability
 
-## Reporting a Vulnerability
+Please report security problems privately, not in a public issue.
 
-Use this section to tell people how to report a vulnerability.
+1. Open the repository's **Security** tab on GitHub.
+2. Choose **Report a vulnerability** and describe the problem, the steps to reproduce it, and the version (commit) you tested.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+If that button is not shown, open an ordinary issue that says only that you have a security report and asks for a private way to send it. Leave the details out of the issue.
+
+Reports are read by the maintainer, Jason McCoy (Pre-Failure Research Group). This is a one-person project, so no fixed response time is promised. Valid reports are fixed on `main` and noted in CHANGELOG.md.
+
+## What counts
+
+Examples that matter here: QR content that escapes `shared.safety.safe_display()` and reaches a terminal raw, CSV export cells that a spreadsheet would run as formulas, crashes or hangs caused by a crafted image, and anything that writes outside the data folder.
+
+## Licence
+
+This document is licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).

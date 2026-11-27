@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added (November 27, 2026)
+- constraints.txt: exact versions the full suite last passed with (122 of 122,
+  Python 3.13, Ubuntu 24.04); install with `pip install -r requirements.txt -c constraints.txt`
+- Automated test run on GitHub Actions (.github/workflows/tests.yml)
+- README, QUICKSTART and docs/SETUP.md: the zbar system library step, including
+  the Ubuntu 24.04 package name libzbar0t64 (libzbar0 no longer exists there)
+- SECURITY.md: a real policy in place of GitHub's template
+
 Review and fixes, November 5, 2026. Full details, test output and open items:
 docs/REVIEW-RECORD-2026-11-05.md
 

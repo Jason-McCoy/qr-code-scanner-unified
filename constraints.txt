@@ -1,0 +1,37 @@
+# Exact versions the full test suite last passed with:
+# 122 of 122 tests, Python 3.13.18, Ubuntu 24.04, November 27, 2026.
+# Use with: pip install -r requirements.txt -c constraints.txt
+# requirements.txt keeps the wider ranges the code is meant to support.
+# Every package below, including indirect ones, is pinned.
+black==26.10.1
+certifi==2026.11.20
+charset-normalizer==3.5.3
+click==8.5.1
+coverage==7.17.5
+flake8==7.5.0
+idna==3.20
+iniconfig==2.3.1
+mccabe==0.7.0
+mypy_extensions==1.2.0
+numpy==2.5.5
+opencv-python==5.1.0.95
+packaging==26.4
+pathspec==1.1.1
+pillow==13.0.0
+platformdirs==4.14.8
+pluggy==1.7.0
+pycodestyle==2.15.0
+pyflakes==4.1.0
+Pygments==2.21.0
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.19
+PyQt5_sip==12.20.1
+pytest==9.2.0
+pytest-cov==7.1.0
+python-dotenv==1.2.4
+pytokens==0.4.1
+pyzbar==0.1.9
+requests==2.34.2
+SQLAlchemy==2.1.9
+typing_extensions==4.16.0
+urllib3==2.8.0

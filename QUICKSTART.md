@@ -8,9 +8,9 @@ git clone https://github.com/Jason-McCoy/qr-code-scanner-unified.git
 cd qr-code-scanner-unified
 python -m venv venv
 source venv/bin/activate  # Windows: venv\Scripts\activate
-pip install -r requirements.txt
+pip install -r requirements.txt -c constraints.txt
 ```
-pyzbar also needs the zbar library (Linux: `sudo apt install libzbar0`; the Windows pyzbar wheel includes it).
+pyzbar also needs the zbar library: on Ubuntu 24.04 and later `sudo apt install libzbar0t64`, on older Debian and Ubuntu `sudo apt install libzbar0`; the Windows pyzbar wheel includes it. constraints.txt pins the versions the tests last passed with.
 
 **Termux (Android):** see the setup notes at the top of `requirements-termux.txt`, then:
 ```bash
