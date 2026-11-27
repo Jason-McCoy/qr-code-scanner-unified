@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-11-27
+
+Tagged v1.1.0. Tested: 122 of 122 tests, Python 3.13, Ubuntu 24.04, with the
+versions in constraints.txt.
+
 ### Added (November 27, 2026)
 - constraints.txt: exact versions the full suite last passed with (122 of 122,
   Python 3.13, Ubuntu 24.04); install with `pip install -r requirements.txt -c constraints.txt`

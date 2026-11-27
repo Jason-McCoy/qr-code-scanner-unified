@@ -282,7 +282,7 @@ print(Config.AUTO_SAVE)     # True
 | Property | Type | Default | Description |
 |----------|------|---------|-------------|
 | `APP_NAME` | str | "QR Code Scanner Unified" | Application name |
-| `APP_VERSION` | str | "1.0.0" | Application version |
+| `APP_VERSION` | str | "1.1.0" | Application version |
 | `CAMERA_INDEX` | int | 0 | Camera device index |
 | `SCAN_TIMEOUT` | int | 30 | Max scan duration (seconds) |
 | `AUTO_SAVE` | bool | True | Auto-save scans |

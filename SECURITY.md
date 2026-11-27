@@ -2,7 +2,12 @@
 
 ## Supported versions
 
-This project has no numbered releases yet. Security fixes go to the `main` branch only. Use the latest `main`.
+| Version | Supported |
+|---------|-----------|
+| 1.1.0 (tag v1.1.0) and the latest `main` | Yes |
+| 1.0.0 and older | No |
+
+Security fixes go to the `main` branch first.
 
 ## Reporting a vulnerability
 

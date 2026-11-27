@@ -34,7 +34,7 @@ class Config:
 
     # Application metadata
     APP_NAME = "QR Code Scanner Unified"
-    APP_VERSION = "1.0.0"
+    APP_VERSION = "1.1.0"
 
     # Paths
     BASE_DIR = _BASE_DIR
