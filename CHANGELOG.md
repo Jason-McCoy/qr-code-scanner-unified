@@ -9,7 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.1.0] - 2026-11-27
 
-Tagged v1.1.0. Tested: 122 of 122 tests, Python 3.13, Ubuntu 24.04, with the
+The 1.1.0 changes are documented on `main`. Tested: 122 of 122 tests, Python 3.13, Ubuntu 24.04, with the
 versions in constraints.txt.
 
 ### Added (November 27, 2026)
@@ -99,7 +99,7 @@ docs/REVIEW-RECORD-2026-11-05.md
 
 ## Future Roadmap
 
-### [1.1.0] - Planned
+### Unscheduled
 - [ ] PDF export support
 - [ ] Batch scanning mode
 - [ ] QR code filtering by date/type
