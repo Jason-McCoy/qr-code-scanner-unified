@@ -4,7 +4,7 @@
 
 | Version | Supported |
 |---------|-----------|
-| 1.1.0 (tag v1.1.0) and the latest `main` | Yes |
+| Latest `main` (includes the 1.1.0 changes) | Yes |
 | 1.0.0 and older | No |
 
 Security fixes go to the `main` branch first.
