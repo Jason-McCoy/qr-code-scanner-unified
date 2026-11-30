@@ -4,6 +4,8 @@
 
 A cross-platform QR code and barcode scanner written in Python. The same core code runs on an Android phone (in Termux, by scanning camera photos) and on a desktop computer (a PyQt5 window with a live camera view).
 
+[QR Scanner Tools project](https://pfrg.org/qr-scanner-tools) · [Jason McCoy on ORCID](https://orcid.org/0009-0009-3119-2512)
+
 ## Current status
 
 This project is a free, open-source Python codebase. It is not a standalone APK.
